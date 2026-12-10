@@ -1,5 +1,5 @@
 #!/usr/bin/env bash
-NUMJOBS=8
+NUMJOBS=16
 IODEPTH=8
 BS=8m
 SIZE=10G
